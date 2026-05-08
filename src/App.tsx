@@ -64,7 +64,7 @@ export default function PecahUang() {
       {/* NAVIGATION */}
       <nav className="fixed top-0 w-full z-50 bg-white/90 dark:bg-slate-950/90 backdrop-blur-md border-b border-slate-100 dark:border-slate-800 shadow-[0_4px_12px_rgba(15,23,42,0.05)] font-['Manrope'] antialiased">
         <div className="flex items-center justify-between px-8 h-20 max-w-7xl mx-auto">
-          <div className="text-xl font-extrabold tracking-tight text-[#00855d] dark:text-[#68dba9]">
+          <div className="text-xl font-extrabold tracking-tight text-white  ">
             PecahUang.id
           </div>
           <div className="hidden md:flex items-center gap-8">
@@ -315,7 +315,7 @@ export default function PecahUang() {
           <div className="flex flex-col md:flex-row items-center gap-6">
             <div className="text-lg font-bold text-slate-900 dark:text-white">PecahUang.id</div>
             <div className="text-[#5c647a] dark:text-slate-400 text-center md:text-left">
-              © 2024 PecahUang.id. Licensed Financial Services Provider.
+              © 2026 PecahUang.id. Licensed Financial Services Provider.
             </div>
           </div>
           <div className="flex flex-wrap justify-center gap-6">

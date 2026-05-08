@@ -1,10 +1,7 @@
-"use client";
 
-import React from 'react';
 import { motion } from 'framer-motion';
 import {
-    LayoutDashboard,
-    History,
+
     MapPin,
     TrendingUp,
     Wallet,
@@ -105,7 +102,7 @@ export default function Dashboard() {
                 <header className="mb-12 flex flex-col md:flex-row md:items-end justify-between gap-6">
                     <motion.div initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }}>
                         <h1 className="text-4xl md:text-5xl font-black tracking-tight mb-3 font-display">Dashboard</h1>
-                        <p className="text-slate-500 font-medium max-w-md">Ringkasan aktivitas penukaran uang Anda untuk periode bulan Mei 2024.</p>
+                        <p className="text-slate-500 font-medium max-w-md">Ringkasan aktivitas penukaran uang Anda untuk periode bulan Mei 2026.</p>
                     </motion.div>
 
                     <motion.div

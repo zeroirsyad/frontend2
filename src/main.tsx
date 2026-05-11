@@ -8,20 +8,37 @@ import Penukaran from './user/penukaran.tsx'
 import Signin from './auth/signin.tsx'
 import Signup from "./auth/signup.tsx"
 import Dashboard from './admin/dashbord.tsx'
+import AuthSuccess from './auth/success.tsx'
+import { AuthProvider } from './context/AuthContext.tsx'
+import ProtectedRoute from './components/ProtectedRoute.tsx'
 
 const route = createBrowserRouter([
   { path: "/", element: <App /> },
-  { path: "/penukaran", element: <Penukaran /> },
   { path: "/signin", element: <Signin /> },
   { path: "/signup", element: <Signup /> },
+  { path: "/auth/success", element: <AuthSuccess /> },
+  {
+    path: "/penukaran",
+    element: (
+      <ProtectedRoute requiredRole="user">
+        <Penukaran />
+      </ProtectedRoute>
+    ),
+  },
   {
     path: "/dashboard",
-    element: <Dashboard />
+    element: (
+      <ProtectedRoute requiredRole="admin">
+        <Dashboard />
+      </ProtectedRoute>
+    ),
   },
 ]);
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
-    <RouterProvider router={route} />
+    <AuthProvider>
+      <RouterProvider router={route} />
+    </AuthProvider>
   </StrictMode>,
 )
